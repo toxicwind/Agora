@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agora-auction"
+version = "0.1.0"
+description = "A minimal framework for confidence-calibrated, auction-based task allocation"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  {name = "Kaiji Zhou"},
+  {name = "Ales Leonardis"},
+  {name = "Yue Feng"},
+]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+]
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
