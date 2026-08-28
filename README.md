@@ -44,12 +44,30 @@ paper's reproducibility configuration.
 ## Release scope
 
 This repository is a clean framework preview accompanying the paper
-*Agora: Enhancing LLM Agent Reasoning via Auction-Based Task Allocation*.
+*Agora: Enhancing LLM Agent Reasoning Via Auction-Based Task Allocation*.
 It contains the orchestration logic only. It intentionally excludes datasets,
 calibration samples and checkpoints, model outputs, experiment results, and
 credentials. The paper reports the experimental setup; complete runnable
 configurations will accompany the fuller release.
 
 Benchmark adapters, fuller reproducibility utilities, and expanded
-documentation will be added in a later release. The citation entry will be
-updated after the archival version is published.
+documentation will be added in a later release.
+
+## Citation
+
+Until the ACL Anthology version is available, please cite the arXiv preprint:
+
+```bibtex
+@misc{zhou2026agora,
+  title         = {{Agora}: Enhancing {LLM} Agent Reasoning Via Auction-Based Task Allocation},
+  author        = {Zhou, Kaiji and Leonardis, Ale{\v{s}} and Feng, Yue},
+  year          = {2026},
+  eprint        = {2607.09600},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI},
+  url           = {https://arxiv.org/abs/2607.09600}
+}
+```
+
+This entry will be replaced with the official ACL Anthology metadata after
+publication.
